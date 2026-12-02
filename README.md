@@ -78,11 +78,10 @@ technova-solutions/
 O código do projeto segue rigorosamente os padrões web internacionais estabelecidos pelo **World Wide Web Consortium (W3C)**:
 
 - **HTML5 Validator:** [Validar no W3C Markup Validation Service](https://validator.w3.org/)
-- **CSS3 Validator:** [Validar no W3C CSS Validation Service](https://jigsaw.w3.org/css-validator/validator)
 
 > 📸 *Adicione abaixo os prints das telas de validação com 0 erros após salvar as imagens na pasta `img/`:*
 >
-> ```markdown
+> 
 > ![Validação HTML W3C](img/validacao.png)
 > ![Validação CSS W3C](img/csscorreto.png)
 > ```
