@@ -106,13 +106,9 @@ O código do projeto segue rigorosamente os padrões web internacionais estabele
 
 1. Clone este repositório no seu computador:
    ```bash
-   git clone https://github.com/Isafrsilva/technova-solutions.git
+   https://github.com/Isafrsilva/technova-solutions.git
    ```
-2. Acesse a pasta do projeto:
-   ```bash
-   cd technova-solutions
-   ```
-3. Abra o arquivo `index.html` diretamente no seu navegador de preferência (ou utilize a extensão **Live Server** no VS Code).
+2. Abra o arquivo `index.html` diretamente no seu navegador de preferência (ou utilize a extensão **Live Server** no VS Code).
 
 ---
 
