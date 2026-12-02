@@ -55,7 +55,8 @@ O layout e a identidade visual foram planejados previamente no Figma antes da co
 
 ![Protótipo no Figma](img/figma.png)
 
-( `https://www.figma.com/design/LmAG49Voh7pjyjhFagCU2v/TechNova-Solutions?node-id=0-1&t=DinWenY1rqEmc377-1`)*
+- **Link do Protótipo:** [Acessar projeto no Figma](https://www.figma.com/design/LmAG49Voh7pjyjhFagCU2v/TechNova-Solutions?node-id=0-1&t=DinWenY1rqEmc377-1)
+
 
 ---
 
@@ -116,4 +117,3 @@ O código do projeto segue rigorosamente os padrões web internacionais estabele
 
 Desenvolvido por **Isabela Ferreira** — Curso Técnico em Desenvolvimento de Sistemas (2º Semestre - LIMA).
 
-[![GitHub](https://shields.io)](https://github.com/Isafrsilva)
