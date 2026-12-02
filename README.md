@@ -81,10 +81,11 @@ O código do projeto segue rigorosamente os padrões web internacionais estabele
 
 > 📸 *Adicione abaixo os prints das telas de validação com 0 erros após salvar as imagens na pasta `img/`:*
 >
-> 
-> ![Validação HTML W3C](img/validacao.png)
-> ![Validação CSS W3C](img/csscorreto.png)
-> ```
+
+![Validação HTML W3C](img/validacao.png)
+
+![Validação CSS W3C](img/csscorreto.png)
+
 
 ---
 
